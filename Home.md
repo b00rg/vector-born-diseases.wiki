@@ -1,11 +1,13 @@
 Welcome to the vector-born-diseases wiki!
 
 `SUMMARY`
+
 Vector-borne diseases cause more than 700,000 deaths annually, and account for more than 17% of all infectious diseases. In today’s pandemic-ridden society, disease prevention and control has become all the more prevalent. However, while the threat of disease has increased in recent years, technologies’ preventive measures have also developed in equal measure. Contact tracing, telemedicine, face detection for the unmasked, all of these help reduce infection rates. 
 Covid-19 is not the first time there has been a pandemic outbreak, nor will it be the last. According to WHO, there was an estimated 229 million cases of malaria worldwide. Malaria is carried by the female Anopheles mosquito, which transmits the virus (aka the vector) to humans by biting them. Malaria is not the only source of vector-borne diseases, unfortunately. Other diseases include the Aedes mosquito which carries the Zika virus, ticks which carry Lyme disease, and fleas, which caused the infamous Bubonic Plague.
 My project aims to use image recognition through Neural Networks to correctly identify harmful insects that may carry disease. While researching for the project, I noticed that the majority of the death rates of VBDs were in the Developing World. As many people would be unable to access or afford proper medical care, I hope that the population would be able to correctly identify whether the insect was a carrier or not based on its image, thereby causing reason for possible caution. Another potential application (such as in mosquito alert for aedes mosquitos) would be to use crowdsourcing and mobile applications to build a live map of vector carriers, thus raising community awareness of areas of possible concern, containing a reporting system of bites, vector carriers, and breeding sites.
 
 `INTRODUCTION`
+
 I came up with the abstract for this project due to family members who suffered from vector-borne illnesses. Although my mother and grandmother were fortunate enough to afford appropriate healthcare, this was not the case for the majority of the population where they lived. I thought that it might be an interesting subject to pursue through the field of computer vision, and eventually decided to follow through with the project due to the significant impact infectious diseases has had on the world in the past years. I hope that this project will help the general population with disease control, to reduce the chances of an outbreak of a disease carried by insects or other animals. As the pandemic has influenced the general population negatively in multiple areas, such as mortality rates and mental health, all the way to education, I considered it a relevant and potentially useful topic to study. 
 I hoped to use artificial intelligence (more specifically, neural networks) to identify if an insect in a picture was a vector carrier. There has been previous research in the field, however, this has only been used to identify the aedes mosquito. This app is called Mosquito Alert. 
 
@@ -18,6 +20,7 @@ PICAT is an integrated platform that controls viruses in Catalonia; they use dat
 I hope that my project will build upon this by adding various different species of mosquitos such  as the culex or anopheles, as well as other genera such as ticks or flies. 
 
 `GENERA OF VECTOR-BORNE DISEASES`
+
 In this section I will be outlining the different types of genus of disease carriers that will be included in my image recognition software. 
 
 **Aedes Mosquito**
@@ -40,6 +43,7 @@ Image recognition for Aedes is possible due to its distinctive black and white m
 Symptoms of yellow fever include fever, headache, jaundice, muscle pain, nausea, vomiting and fatigue. Although only a finite proportion of patients infected develop severe symptoms, approximately half of those die within 7-10 days. Epidemics occur in heavily populated areas with  low vaccination rates, the Aedes transmitting the virus from person to person.
 
 **Anopheles Mosquito**
+
 While the Aedes mosquito had distinctive tiger-like stripes, the anopheles mosquito has less defining characteristics, thereby making it harder to identify using image recognition. Note its thin, long legs, large wings, and brown-striped body. When not engorged, the abdomen appears slim. Over 100 species of the genus Anopheles out of 350 can transmit Plasmodium, which can cause malaria, but only approximately 35 commonly transmit Plasmodium. Due to lack of data availability, I was only able to train my model on the 14 species below. Anopheles species I used for model training are as follows:
 •	Albimanus
 •	Barberi, although this is not considered an important vector of malaria in the wild.
@@ -60,6 +64,7 @@ While the Aedes mosquito had distinctive tiger-like stripes, the anopheles mosqu
 In 2019, it is estimated that 229 million people were infected with malaria, with 409,000 deaths. Infected experience fever, chills, headache, nausea, vomiting, diarrhoea, etc.
 
 **Tick**
+
 Ticks are responsible for the spread of Lyme disease. Unlike the rest of the vectors mentioned, ticks are arachnids, not insects. Only certain species of tick transmit Lyme disease. To transmit Lyme disease, the tick must be attached for more than 24 hours in most cases. The ticks that I trained my model on are as follows:
 
 •	Dermacentor Variabilis, vector of the bacteria that causes Rickettsia rickettsia, 
@@ -87,12 +92,15 @@ Ticks are responsible for the spread of Lyme disease. Unlike the rest of the vec
 The bacterium Borrelia burgdorferri, is the vector for Lyme disease. It can be transmitted through the bites of infected ticks. 
 
 **Culex Mosquito**
+
 The Culex mosquito is capable of transmitting a variety of diseases such as malaria, filariasis, and the West Nile virus. Like the anopheles mosquito, it has a brown-striped abdomen. However, to differentiate the two in image recognition, one must consider the length of the maxillary palps, which should be shorter than the proboscis, compared to anopheles, which have palps as long as the proboscis. Anopheline mosquitos have spotted wings, whereas the culex have clear wings. 
 
 **Lice**
+
 Only the body louse (Pediculus humanus) is known to be a vector of disease. They are vectors of epidemic typhus, trench fever and epidemic relapsing fever. Due to lack of data availability at present, the neural network was trained on many different species of louse, not limited to Pediculus humanus, the vector carrier. The case rates have dropped in the recent century (save for outbreaks in sub-Saharan Africa), but still has a 30-70% mortality rate.
 
 **Flea**
+
 Vector of the infamous Bubonic Plague, this parasite prefers animal hosts but will bite humans when animals are unavailable. Adult fleas find hosts by detecting body heat, movement, the vibrations caused by movement, and breathing. Fleas transmit bacteria that cause disease primarily through the processes of feeding on hosts or through faecal contamination, when infected flea faeces are scratched into an open wound. Following human diseases that can be spread by fleas include:
 
 •	Plague, transmitted by oriental rat flea and ground squirrel rat fleas
@@ -103,18 +111,22 @@ Vector of the infamous Bubonic Plague, this parasite prefers animal hosts but wi
 •	Fleas also carry tapeworms
 
 **Triatominae**
+
 Commonly known as kissing bugs, these bugs feed on vertebrate blood. All triatomine species are potential vectors of the Changas disease parasite Trypanosoma cruzi. Their bites can cause anaphylaxis in humans. 
 
 `HUMAN INTERACTION WITH VECTORS`
+
 A diagram explaining the transfer of vectors through mosquitos
 In all cases of the spread of diseases, the bite is the essential part of transmission of a vector from a host to carrier, and from a carrier to host. If neither the carrier or host are infected, the disease is not transmitted in any way, and only blood and saliva are exchanged. This is a completely different story when the human is infected- then the pathogen can be transferred to the carrier, and, in a few days, the infectious mosquito can transfer the vector by biting another person through its saliva. 
 
 `UNDERFITTING AND OVERFITTING`
+
 One problem in my neural network that I immediately identified before even beginning to program was underfitting. Underfitting is a problem associated with the neural network failing to capture the complexity of the data resulting in poor training testing and poor unseen data testing. With little data in the majority of the insect genera, I found it difficult to keep bias at a minimum and have a high variance in the dataset. So, I decided to increase my dataset through image augmentations. Although this solution is not ideal, as it is essentially variations of the already given images, it was the best solution with the dataset I mined, as it would be near impossible to create a larger dataset of images due to the specific nature of data required. Attempts were made at finding datasets of vector carriers, however, none seemed to be available, or even had been created before. I hope to improve this flaw in the system by using the data collected from the use of the neural network to train the neural network, thus improving its accuracy. 
  
 The opposite of underfitting is overfitting, occurring due to overtraining and poor optimization. Fortunately this did not pose any difficulty during the training of the neural network.
 
 `APPLICATIONS IN SOCIETY`
+
 My hope is that the general population will be able to use my program to correctly identify harmful insects from the helpful ones. 
 
 _'Every year there are more than 700,000 deaths from diseases such as malaria, dengue, schistosomiasis, human African trypanosomiasis, leishmaniasis, Chagas disease, yellow fever, Japanese encephalitis and onchocerciasis. '_
@@ -133,9 +145,11 @@ I hope that this neural network could possibly be utilised in the tracking of ve
 Although it may seem contradictory to assume the majority of the developing world population to have access to services to be used in said tracking, according to the UN ‘… there are 650 million mobile users in Africa, surpassing the number in the United States or Europe. In some African countries more people have access to a mobile phone than to clean water, a bank account or electricity.’ Therefore, it can be assumed that a high enough percentage of the population would have access to services that would enable them to utilize the neural network, thereby making it possible to track the vector clusters using geolocation.
 
 `SOURCES OF ERROR`
+
 One concern of the neural network would be an increase in percentage error while applying the model to real-life situations. As all of the images used during training of the neural network were mined from the web, a concern of mine would be the network failing to correctly identify the vector carrier in everyday situations, i.e. in imperfect lighting, unclear focus, moving vector carrier, multiple objects in the image, etc. A way to combat this would be to deploy the model prematurely and to use the identifying pictures sent in by the users in imperfect situations in the model training itself. A solution for multiple objects in the picture is simple; use the pretrained weights and dataset on ImageNet and, using bounding boxes, identify what the other objects in the picture are. 
 
-`REFERENCES`	
+`REFERENCES`
+	
 1.	_Stanford CS230: Deep Learning | Autumn 2018 _
 _Introduction to Convolutional Neural Networks for Visual Recognition _
 I used the following lectures to familiarize myself with deep learning, and to get an idea on how to create a convolutional neural network.
@@ -197,6 +211,7 @@ m)	rileynwong.com
 _Debugging_
 Thank you to Andrew Burgess (TCD Computational Physics) for assistance in debugging of code 
 Proofreading
+
 Thank you to Ms. Breen and Mr. O’Braonain at Wesley College, Dublin for proofreading the PowerPoint and report.
 
 _Image Augmentation Libraries_
