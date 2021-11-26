@@ -15,7 +15,7 @@ Animals trained on include:
 * Blackfly
 * Triatoma (a.k.a. kissing bug)
 
-![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse4.mm.bing.net%2Fth%3Fid%3DOIP.nbvSmcNjvJcLXaZ_0Fam5wHaE_%26pid%3DApi&f=1)
+![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fs-media-cache-ak0.pinimg.com%2F736x%2F99%2Fa7%2F94%2F99a7946efc2679a3cae4a29fa48fc037--cricket-bugs.jpg&f=1&nofb=1)
 
 Code is written in python using tensorflow, keras, numpy, skimage, and PIL libraries.
 
